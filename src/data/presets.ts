@@ -1,0 +1,121 @@
+import type { CarPreset } from '../types/car';
+
+// 전기차 프리셋 (2024년 기준)
+export const evPresets: CarPreset[] = [
+  {
+    name: '현대 아이오닉6 롱레인지 2WD',
+    price: 5605,
+    efficiency: 6.2,
+    batteryCapacity: 77.4,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/ioniq6/intro',
+  },
+  {
+    name: '현대 아이오닉5 롱레인지 2WD',
+    price: 5475,
+    efficiency: 5.5,
+    batteryCapacity: 77.4,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/ioniq5/intro',
+  },
+  {
+    name: '기아 EV6 롱레인지 2WD',
+    price: 5730,
+    efficiency: 5.3,
+    batteryCapacity: 77.4,
+    brand: '기아',
+    url: 'https://www.kia.com/kr/vehicles/ev6/features',
+  },
+  {
+    name: '기아 EV9 롱레인지 2WD',
+    price: 7700,
+    efficiency: 4.2,
+    batteryCapacity: 99.8,
+    brand: '기아',
+    url: 'https://www.kia.com/kr/vehicles/ev9/features',
+  },
+  {
+    name: '테슬라 모델3 RWD',
+    price: 4990,
+    efficiency: 6.5,
+    batteryCapacity: 60,
+    brand: '테슬라',
+    url: 'https://www.tesla.com/ko_kr/model3',
+  },
+  {
+    name: '테슬라 모델Y RWD',
+    price: 5699,
+    efficiency: 5.8,
+    batteryCapacity: 60,
+    brand: '테슬라',
+    url: 'https://www.tesla.com/ko_kr/modely',
+  },
+  {
+    name: '쉐보레 이쿼녹스 EV',
+    price: 5500,
+    efficiency: 5.0,
+    batteryCapacity: 85,
+    brand: '쉐보레',
+    url: 'https://www.chevrolet.co.kr/equinox-ev',
+  },
+];
+
+// 내연기관 프리셋 (2024년 기준)
+export const icePresets: CarPreset[] = [
+  {
+    name: '현대 쏘나타 2.0 가솔린',
+    price: 3312,
+    efficiency: 12.5,
+    displacement: 1999,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/sonata-the-edge/intro',
+  },
+  {
+    name: '현대 아반떼 1.6 가솔린',
+    price: 2138,
+    efficiency: 14.2,
+    displacement: 1598,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/avante/intro',
+  },
+  {
+    name: '현대 그랜저 2.5 가솔린',
+    price: 4212,
+    efficiency: 10.5,
+    displacement: 2497,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/grandeur/intro',
+  },
+  {
+    name: '기아 K5 2.0 가솔린',
+    price: 3280,
+    efficiency: 12.8,
+    displacement: 1999,
+    brand: '기아',
+    url: 'https://www.kia.com/kr/vehicles/k5/features',
+  },
+  {
+    name: '기아 K8 2.5 가솔린',
+    price: 4110,
+    efficiency: 10.8,
+    displacement: 2497,
+    brand: '기아',
+    url: 'https://www.kia.com/kr/vehicles/k8/features',
+  },
+  {
+    name: '현대 투싼 1.6T 가솔린',
+    price: 3115,
+    efficiency: 11.5,
+    displacement: 1598,
+    brand: '현대',
+    url: 'https://www.hyundai.com/kr/ko/e/vehicles/tucson/intro',
+  },
+  {
+    name: '기아 스포티지 2.0 가솔린',
+    price: 3050,
+    efficiency: 11.2,
+    displacement: 1999,
+    brand: '기아',
+    url: 'https://www.kia.com/kr/vehicles/sportage/features',
+  },
+];
